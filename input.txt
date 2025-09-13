@@ -1,0 +1,6 @@
+1,mouni,vzm
+5,mrudula,vizag
+3,bharat,vzm
+4,navya,vizag
+5,teju,rjm
+6,ravi,vizag
